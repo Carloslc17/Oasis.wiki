@@ -149,15 +149,15 @@ mvn test
 
 ## Estructura de la Wiki
 
-1. **[[Metodología de Desarrollo](https://claude.ai/chat/Metodolog%C3%ADa-de-Desarrollo)](Metodología-de-Desarrollo)** — Cómo se ha organizado y llevado a cabo el desarrollo del proyecto.
-2. **[[Objetivos del Proyecto](https://claude.ai/chat/Objetivos-del-Proyecto)](Objetivos-del-Proyecto)** — Objetivos funcionales y no funcionales definidos para la aplicación.
-3. **[[Calidad](https://claude.ai/chat/Calidad)](Calidad)** — Métricas y criterios de calidad aplicados al proyecto.
-4. **[[Plan de Mantenimiento](https://claude.ai/chat/Plan-de-Mantenimiento)](Plan-de-Mantenimiento)** — Estrategia de mantenimiento de la aplicación.
-5. **[[Testing](https://claude.ai/chat/Testing)](Testing)** — Pruebas realizadas sobre la aplicación.
+1. **[[Metodología de Desarrollo]](Metodología-de-Desarrollo)** — Cómo se ha organizado y llevado a cabo el desarrollo del proyecto.
+2. **[[Objetivos del Proyecto]](Objetivos-del-Proyecto)** — Objetivos funcionales y no funcionales definidos para la aplicación.
+3. **[[Calidad]](Calidad)** — Métricas y criterios de calidad aplicados al proyecto.
+4. **[[Plan de Mantenimiento]](Plan-de-Mantenimiento)** — Estrategia de mantenimiento de la aplicación.
+5. **[[Testing]](Testing)** — Pruebas realizadas sobre la aplicación.
 6. **SPRINTs** — Documentación de cada sprint del desarrollo:
-   - [[SPRINT 1](https://claude.ai/chat/SPRINT-1)](SPRINT-1)
-   - [[SPRINT 2](https://claude.ai/chat/SPRINT-2)](SPRINT-2)
-   - [[SPRINT 3](https://claude.ai/chat/SPRINT-3)](SPRINT-3)
+   - [[SPRINT 1]](SPRINT-1)
+   - [[SPRINT 2]](SPRINT-2)
+   - [[SPRINT 3]](SPRINT-3)
 
 ---
 
