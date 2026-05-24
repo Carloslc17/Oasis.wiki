@@ -18,6 +18,8 @@ Finalizar la plataforma implementando los **filtros avanzados de búsqueda** par
 |---|---|---|---|
 | [[#11](https://github.com/Carloslc17/Oasis/issues/11)](https://github.com/Carloslc17/Oasis/issues/11) | Filtros avanzados de búsqueda | `enhancement` | Cerrado |
 | [[#12](https://github.com/Carloslc17/Oasis/issues/12)](https://github.com/Carloslc17/Oasis/issues/12) | Sistema de reservas | `enhancement` | Cerrado |
+| [[#15](https://github.com/Carloslc17/Oasis/issues/15)](https://github.com/Carloslc17/Oasis/issues/15) | Problemas al iniciar sesión | `bug` | Cerrado |
+| [[#18](https://github.com/Carloslc17/Oasis/issues/18)](https://github.com/Carloslc17/Oasis/issues/18) | Implementar lista de deseos | `enhancement` | Cerrado |
 
 ---
 
@@ -29,12 +31,15 @@ Ampliación del sistema de búsqueda de alquileres con filtros avanzados que per
 ### #12 — Sistema de reservas
 Implementación de parte del módulo de reservas: el inquilino puede seleccionar una propiedad e iniciar el proceso de reserva.
 
+### #15 — Problemas al iniciar sesión
+
+### #18 — Implementar lista de deseos
+
 ---
 
 ## Estado del Sprint
 
 | Total issues | Completados | Pendientes |
 |---|---|---|
-| 2 | 2 | 0 |
+| 4 | 4 | 0 |
 
-Este sprint está actualmente **en curso**. La información se actualizará conforme se vayan cerrando los issues.
