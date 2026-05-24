@@ -26,7 +26,7 @@ Intencionalidad | 21 | 21
 Adaptabilidad | 20 | 20
 Responsabilidad | 0 | 0
 
-<h3>Objetivos de calidad</h2>
+<h2>Objetivos de calidad</h2>
 
 El proyecto establece como objetivos:
 
