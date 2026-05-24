@@ -46,7 +46,7 @@ Finalizar la plataforma implementando los **filtros avanzados de búsqueda** par
 Ampliación del sistema de búsqueda de alquileres con filtros avanzados que permitan a los inquilinos refinar los resultados por criterios como precio, ubicación, tipo de inmueble u otras características relevantes.
 
 ### #12 — Sistema de reservas
-Implementación del módulo completo de reservas: el inquilino puede seleccionar una propiedad, iniciar el proceso de reserva y completar el pago integrado dentro de la aplicación.
+Implementación de parte del módulo de reservas: el inquilino puede seleccionar una propiedad e iniciar el proceso de reserva.
 
 ---
 
