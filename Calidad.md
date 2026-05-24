@@ -26,6 +26,15 @@ Intencionalidad | 21 | 21
 Adaptabilidad | 20 | 20
 Responsabilidad | 0 | 0
 
+<h3>Objetivos de calidad</h2>
+
+El proyecto establece como objetivos:
+
+- Mantener una valoración alta de mantenibilidad.
+- Minimizar la aparición de bugs y vulnerabilidades.
+- Reducir duplicaciones de código.
+- Garantizar cobertura suficiente mediante testing automatizado.
+
 <hr>
 <h2>Arquitectura en Capas</h2>
 <p>La aplicación sigue una <strong>arquitectura en capas</strong> que favorece la separación de responsabilidades y facilita el mantenimiento:</p>
