@@ -17,9 +17,9 @@ Finalizar la plataforma implementando los **filtros avanzados de búsqueda** par
 | # | Título | Tipo | Estado |
 |---|---|---|---|
 | [[#11](https://github.com/Carloslc17/Oasis/issues/11)](https://github.com/Carloslc17/Oasis/issues/11) | Filtros avanzados de búsqueda | `enhancement` | Cerrado |
-| [[#12] | Sistema de reservas | `enhancement` | Cerrado |
-| [[#15] | Problemas al iniciar sesión | `bug` | Cerrado |
-| [[#18] | Implementar lista de deseos | `enhancement` | Cerrado |
+| [[#12](https://github.com/Carloslc17/Oasis/issues/12)](https://github.com/Carloslc17/Oasis/issues/12) | Sistema de reservas | `enhancement` | Cerrado |
+| [[#15](https://github.com/Carloslc17/Oasis/issues/15)](https://github.com/Carloslc17/Oasis/issues/15) | Problemas al iniciar sesión | `bug` | Cerrado |
+| [[#18](https://github.com/Carloslc17/Oasis/issues/18)](https://github.com/Carloslc17/Oasis/issues/18) | Implementar lista de deseos | `enhancement` | Cerrado |
 
 ---
 
