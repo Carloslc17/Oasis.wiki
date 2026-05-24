@@ -1,27 +1,4 @@
-<html>
-<body>
-<!--StartFragment--><html><head></head><body><h1>SPRINT 2</h1>
-<h2>Resumen</h2>
-<p>El <strong>Sprint 2</strong> fue el sprint más extenso del proyecto, abarcando las funcionalidades principales de la aplicación: gestión de propiedades, búsqueda de alquileres, mejoras de interfaz y la integración de Spring Security para securizar la aplicación.</p>
-<hr>
-<h2>Objetivo del Sprint</h2>
-<p>Desarrollar el núcleo funcional de la plataforma: que los propietarios puedan gestionar sus inmuebles, los inquilinos puedan buscarlos, y que toda la aplicación quede protegida con autenticación y autorización.</p>
-<hr>
-<h2>Issues Completados</h2>
-
-# | Título | Tipo | Estado
--- | -- | -- | --
-#3 | Mejora de la interfaz de usuario | enhancement | Cerrado
-#5 | Gestión de propiedades | enhancement | Cerrado
-#6 | Página home | enhancement | Cerrado
-#7 | Búsqueda de alquileres | enhancement | Cerrado
-#8 | Corregir fallo al cargar HTML | bug | Cerrado
-#13 | Spring Security | enhancement | Cerrado
-
-
-<p>Sprint completado satisfactoriamente. La aplicación cuenta ya con sus funcionalidades principales operativas y con seguridad integrada.</p></body></html><!--EndFragment-->
-</body>
-</html># SPRINT 2
+# SPRINT 2
 
 ## Resumen
 
