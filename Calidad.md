@@ -17,7 +17,7 @@ El análisis realizado permite detectar:
 - Security Rating: evaluación de riesgos de seguridad detectados.
 </p>
 
-<h3>Resultados</h3>
+<h2>Resultados</h2>
 
 Tipo error | Cantidad | Final
 -- | -- | --
