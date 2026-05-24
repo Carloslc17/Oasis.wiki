@@ -16,8 +16,8 @@ Finalizar la plataforma implementando los **filtros avanzados de búsqueda** par
 
 | # | Título | Tipo | Estado |
 |---|---|---|---|
-| [[#11](https://github.com/Carloslc17/Oasis/issues/11)](https://github.com/Carloslc17/Oasis/issues/11) | Filtros avanzados de búsqueda | `enhancement` | Abierto |
-| [[#12](https://github.com/Carloslc17/Oasis/issues/12)](https://github.com/Carloslc17/Oasis/issues/12) | Sistema de reservas | `enhancement` | Abierto |
+| [[#11](https://github.com/Carloslc17/Oasis/issues/11)](https://github.com/Carloslc17/Oasis/issues/11) | Filtros avanzados de búsqueda | `enhancement` | Cerrado |
+| [[#12](https://github.com/Carloslc17/Oasis/issues/12)](https://github.com/Carloslc17/Oasis/issues/12) | Sistema de reservas | `enhancement` | Cerrado |
 
 ---
 
@@ -35,6 +35,6 @@ Implementación de parte del módulo de reservas: el inquilino puede seleccionar
 
 | Total issues | Completados | Pendientes |
 |---|---|---|
-| 2 | 0 | 2 |
+| 2 | 2 | 0 |
 
 Este sprint está actualmente **en curso**. La información se actualizará conforme se vayan cerrando los issues.
