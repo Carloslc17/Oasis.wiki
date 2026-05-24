@@ -3,6 +3,29 @@
 <!--StartFragment--><html><head></head><body><h1>Calidad</h1>
 <h2>Criterios de Calidad</h2>
 <p>El proyecto <strong>Oasis</strong> aplica una serie de criterios y prácticas para garantizar la calidad del código y del producto entregado.</p>
+<h2>Análisis de código</h2>
+<p>La principal herramienta utilizada para evaluar la calidad del proyecto es SonarQube/SonarCloud, integrada en el proceso de desarrollo para analizar automáticamente el código fuente.
+
+El análisis realizado permite detectar:
+- Bugs: posibles errores de implementación que podrían provocar comportamientos incorrectos.
+- Vulnerabilities: problemas de seguridad potenciales detectados mediante análisis estático.
+- Code Smells: malas prácticas de programación o fragmentos de código que dificultan el mantenimiento.
+- Duplicaciones: bloques de código repetidos que aumentan la complejidad y el coste de mantenimiento.
+- Cobertura de tests: porcentaje de código validado mediante pruebas automatizadas.
+- Maintainability Rating: evaluación de la facilidad de mantenimiento del proyecto.
+- Reliability Rating: medida de la fiabilidad del código respecto a errores potenciales.
+- Security Rating: evaluación de riesgos de seguridad detectados.
+</p>
+
+<h3>Resultados</h3>
+
+Tipo error | Cantidad | Final
+-- | -- | --
+Consistencia | 68 | 68
+Intencionalidad | 21 | 21
+Adaptabilidad | 20 | 20
+Responsabilidad | 0 | 0
+
 <hr>
 <h2>Arquitectura en Capas</h2>
 <p>La aplicación sigue una <strong>arquitectura en capas</strong> que favorece la separación de responsabilidades y facilita el mantenimiento:</p>
