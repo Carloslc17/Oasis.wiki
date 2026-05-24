@@ -2,7 +2,7 @@
 
 ## Resumen
 
-El **Sprint 2** fue el sprint más extenso del proyecto, abarcando las funcionalidades principales de la aplicación: gestión de propiedades, búsqueda de alquileres, mejoras de interfaz y la integración de Spring Security para securizar la aplicación.
+El **Sprint 2** cubrio las funcionalidades básicas principales de la aplicación: gestión de propiedades, búsqueda de alquileres, mejoras de interfaz y la integración de Spring Security para securizar la aplicación.
 
 ---
 
