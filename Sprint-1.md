@@ -16,8 +16,8 @@ Implementar el sistema de **registro e inicio de sesión** de usuarios en la pla
 
 | # | Título | Tipo | Estado |
 |---|---|---|---|
-| [[#1](https://github.com/Carloslc17/Oasis/issues/1)](https://github.com/Carloslc17/Oasis/issues/1) | Registro de usuarios | `enhancement` | Cerrado |
-| [[#2](https://github.com/Carloslc17/Oasis/issues/2)](https://github.com/Carloslc17/Oasis/issues/2) | Login de usuarios | `enhancement` | Cerrado |
+| [[#1](https://github.com/Carloslc17/Oasis/issues/1)] | Registro de usuarios | `enhancement` | Cerrado |
+| [[#2](https://github.com/Carloslc17/Oasis/issues/2)] | Login de usuarios | `enhancement` | Cerrado |
 
 ---
 
