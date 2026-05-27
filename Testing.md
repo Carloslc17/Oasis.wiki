@@ -35,6 +35,12 @@ Spring Boot Test | Utilidades para pruebas de integración con contexto Spring
 Spring Security Test | Pruebas de endpoints con autenticación simulada
 Maven Surefire Plugin | Ejecución y reporte de los tests en el build
 
+<h1>Diseño de pruebas</h1>
+<h2>1. GestorUsuarios</h2>
+<h2>1. GestorUsuarios</h2>
+<h2>1. GestorUsuarios</h2>
+<h2>1. GestorUsuarios</h2>
+
 </body></html><!--EndFragment-->
 </body>
 </html>
