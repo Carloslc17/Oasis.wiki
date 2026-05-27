@@ -202,6 +202,35 @@ Maven Surefire Plugin | Ejecución y reporte de los tests en el build
   <li>Problemas con el tipo de usuario.</li>
 </ul>
 
+<h2>7. Entidad Reserva</h2>
+
+<h3>Clases de equivalencia</h3>
+<ul>
+  <li>Reserva sin pago asociado → isPagado devuelve false.</li>
+  <li>Reserva con pago asociado → isPagado devuelve true.</li>
+  <li>Fecha actual dentro del intervalo [fechaInicio, fechaFin] → isActiva devuelve true.</li>
+  <li>Fecha actual anterior a fechaInicio → isActiva devuelve false.</li>
+  <li>Fecha actual posterior a fechaFin → isActiva devuelve false.</li>
+  <li>Comparaciones en extremos del intervalo → fechas iguales a inicio o fin son válidas.</li>
+</ul>
+
+<h3>Valores límite</h3>
+<ul>
+  <li>fechaInicio = fecha actual.</li>
+  <li>fechaFin = fecha actual.</li>
+  <li>fechaInicio = fechaFin.</li>
+  <li>Fecha actual = inicio/fin del intervalo.</li>
+  <li>Objeto pago nulo.</li>
+</ul>
+
+<h3>Conjetura de errores</h3>
+<ul>
+  <li>NullPointerException al no controlar valores nulos.</li>
+  <li>Errores en la comparación de fechas pueden provocar resultados incorrectos en isActiva.</li>
+  <li>isPagado puede fallar si el pago no se asigna correctamente</li>
+  <li>Problemas en los límites del intervalo (inicio/fin) podrían provocar errores si no se consideran correctamente.</li>
+</ul>
+
 
 </body></html><!--EndFragment-->
 </body>
