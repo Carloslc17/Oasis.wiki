@@ -37,9 +37,29 @@ Maven Surefire Plugin | Ejecución y reporte de los tests en el build
 
 <h1>Diseño de pruebas</h1>
 <h2>1. GestorUsuarios</h2>
-<h2>1. GestorUsuarios</h2>
-<h2>1. GestorUsuarios</h2>
-<h2>1. GestorUsuarios</h2>
+<h3>Clases de equivalencia</h3>
+<h3>Valores límite</h3>
+<h3>Conjetura de errores</h3>
+<h2>1. GestorInmuebles</h2>
+<h3>Clases de equivalencia</h3>
+<h3>Valores límite</h3>
+<h3>Conjetura de errores</h3>
+<h2>1. GestorBusquedas</h2>
+<h3>Clases de equivalencia</h3>
+<h3>Valores límite</h3>
+<h3>Conjetura de errores</h3>
+<h2>1. GestorReservas</h2>
+<h3>Clases de equivalencia</h3>
+<h3>Valores límite</h3>
+<h3>Conjetura de errores</h3>
+<h2>1. GestorNotificaciones</h2>
+<h3>Clases de equivalencia</h3>
+<h3>Valores límite</h3>
+<h3>Conjetura de errores</h3>
+<h2>1. GestorPagos</h2>
+<h3>Clases de equivalencia</h3>
+<h3>Valores límite</h3>
+<h3>Conjetura de errores</h3>
 
 </body></html><!--EndFragment-->
 </body>
