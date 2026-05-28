@@ -231,6 +231,165 @@ Maven Surefire Plugin | Ejecución y reporte de los tests en el build
   <li>Problemas en los límites del intervalo (inicio/fin) podrían provocar errores si no se consideran correctamente.</li>
 </ul>
 
+<h2>8. VentanaRegistro</h2>
+
+<h3>Clases de equivalencia</h3>
+<ul>
+  <li>Registro de propietario con datos válidos → registro exitoso.</li>
+  <li>Registro de propietario con login existente → error.</li>
+  <li>Registro de inquilino con datos válidos → registro exitoso.</li>
+  <li>Registro de inquilino con login existente → error.</li>
+  <li>Acceso a formularios → se muestra la vista correspondiente.</li>
+</ul>
+
+<h3>Valores límite</h3>
+<ul>
+  <li>Campos de usuario vacíos.</li>
+  <li>Login nulo.</li>
+  <li>Contraseña vacía.</li>
+</ul>
+
+<h3>Conjetura de errores</h3>
+<ul>
+  <li>No validar adecuadamente los campos.</li>
+  <li>No controlar usuarios duplicados en el registro.</li>
+  <li>Errores al redirigir vistas tras el registro.</li>
+  <li>No asignar correctamente los atributos al modelo.</li>
+</ul>
+
+
+<h2>9. VentanaBusqueda</h2>
+
+<h3>Clases de equivalencia</h3>
+<ul>
+  <li>Fechas válidas → búsqueda realizada correctamente.</li>
+  <li>Fechas inválidas (inicio mayor que fin) → error.</li>
+  <li>Búsqueda con filtros (directa, política) → filtrado aplicado.</li>
+  <li>Añadir favorito con usuario autenticado → éxito o error.</li>
+  <li>Usuario no autenticado → redirección a login.</li>
+</ul>
+
+<h3>Valores límite</h3>
+<ul>
+  <li>Fecha inicio igual a fecha fin.</li>
+  <li>Parámetros opcionales nulos (directa, política).</li>
+  <li>Lista de resultados vacía.</li>
+  <li>Principal nulo.</li>
+</ul>
+
+<h3>Conjetura de errores</h3>
+<ul>
+  <li>Error en validación de fechas.</li>
+  <li>NullPointerException si principal es null.</li>
+  <li>No controlar correctamente listas vacías.</li>
+  <li>Error al asignar resultados al modelo.</li>
+</ul>
+
+
+<h2>10. VentanaAltaInmuebles</h2>
+
+<h3>Clases de equivalencia</h3>
+<ul>
+  <li>Registro de inmueble con datos válidos → éxito.</li>
+  <li>Registro fallido → devuelve error.</li>
+  <li>Obtención de inmuebles del propietario → lista devuelta.</li>
+  <li>Alta de disponibilidad.</li>
+  <li>Eliminación de inmueble → redirección correcta.</li>
+</ul>
+
+<h3>Valores límite</h3>
+<ul>
+  <li>Inmueble nulo.</li>
+  <li>ID de inmueble inválido.</li>
+  <li>Lista de inmuebles vacía.</li>
+  <li>Disponibilidad sin valores.</li>
+</ul>
+
+<h3>Conjetura de errores</h3>
+<ul>
+  <li>No validar correctamente el usuario autenticado.</li>
+  <li>Errores al acceder al principal.</li>
+  <li>No comprobar resultados de operaciones del gestor.</li>
+  <li>Fallos al añadir datos al modelo.</li>
+</ul>
+
+
+<h2>11. VentanaReservas</h2>
+
+<h3>Clases de equivalencia</h3>
+<ul>
+  <li>Reserva directa → redirección a pago.</li>
+  <li>Reserva no directa → creación de solicitud.</li>
+  <li>Solicitud creada correctamente → mensaje de éxito.</li>
+  <li>Solicitud fallida → mensaje de error.</li>
+  <li>Principal nulo → redirección a login.</li>
+  <li>Obtención de reservas → lista devuelta.</li>
+</ul>
+
+<h3>Valores límite</h3>
+<ul>
+  <li>ID de disponibilidad inválido.</li>
+  <li>Principal nulo.</li>
+  <li>Lista de reservas vacía.</li>
+  <li>Lista de solicitudes vacía.</li>
+</ul>
+
+<h3>Conjetura de errores</h3>
+<ul>
+  <li>No controlar correctamente el flujo de reserva directa.</li>
+  <li>No validar usuario autenticado.</li>
+  <li>Errores en las redirecciones.</li>
+  <li>No manejar correctamente listas vacías o nulas.</li>
+</ul>
+
+
+<h2>12. VentanaPago</h2>
+
+<h3>Clases de equivalencia</h3>
+<ul>
+  <li>Mostrar formulario con disponibilidad válida → éxito.</li>
+  <li>Realizar pago con usuario autenticado → redirección correcta.</li>
+  <li>Principal nulo -> Redirección a login</li>
+</ul>
+
+<h3>Valores límite</h3>
+<ul>
+  <li>ID de disponibilidad inválido.</li>
+  <li>Método de pago nulo.</li>
+  <li>Principal nulo.</li>
+</ul>
+
+<h3>Conjetura de errores</h3>
+<ul>
+  <li>No validar disponibilidad antes de mostrar formulario.</li>
+  <li>No comprobar usuario autenticado.</li>
+  <li>Errores en la ejecución del pago.</li>
+  <li>Falta de control en redirecciones.</li>
+</ul>
+
+
+<h2>13. VentanaConfirmacionReservas</h2>
+
+<h3>Clases de equivalencia</h3>
+<ul>
+  <li>Solicitud existente → se muestra correctamente.</li>
+  <li>Solicitud inexistente → posible valor nulo.</li>
+</ul>
+
+<h3>Valores límite</h3>
+<ul>
+  <li>ID de solicitud negativo.</li>
+  <li>ID de solicitud inexistente.</li>
+  <li>Objeto solicitud nulo.</li>
+</ul>
+
+<h3>Conjetura de errores</h3>
+<ul>
+  <li>No controlar solicitud nula puede producir errores en la vista.</li>
+  <li>Errores al acceder al modelo si no se asigna correctamente.</li>
+  <li>Falta de validación en identificadores.</li>
+</ul>
+
 
 </body></html><!--EndFragment-->
 </body>
