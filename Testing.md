@@ -52,7 +52,7 @@ Maven Surefire Plugin | Ejecución y reporte de los tests en el build
 
 <p>Se ha priorizado el testing de la capa de dominio (gestores), ya que contienen la lógica principal del sistema.
 También se han desarrollado pruebas para la capa de presentación, verificando el flujo de interacción usuario-sistema</p>
-<p>Las entidades no han sido testeadas en su totalidad. Solo han sido testeadas aquellas entidades que tienen operaciones mas alla de getters y setters</>
+<p>Las entidades no han sido testeadas en su totalidad. Solo han sido testeadas aquellas entidades que tienen operaciones mas alla de getters y setters</p>
 
 
 <h2>1. GestorUsuarios</h2>
