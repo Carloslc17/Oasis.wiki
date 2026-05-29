@@ -2,7 +2,20 @@
 <body>
 <!--StartFragment--><html><head></head><body><h1>Testing</h1>
 <h2>Estrategia de Pruebas</h2>
-<p>El proyecto <strong>Oasis</strong> incluye una suite de pruebas automatizadas ejecutadas con <strong>Maven</strong> y el framework de testing integrado en Spring Boot.</p>
+<p>Para garantizar la calidad del software desarrollado, se ha aplicado una estrategia de testing basada en pruebas unitarias sobre las capas principales del sistema. Estas pruebas se han centrado especialmente en la lógica de negocio, donde se concentra la mayor complejidad y probabilidad de error.</p>
+
+<h2>Herramientas utilizadas</h2>
+
+
+<ul>
+  <li><b>JUnit 5:</b> Framework utilizado para la creación y ejecución de pruebas unitarias.</li>
+  <li><b>Mockito:</b> Herramienta empleada para simular dependencias, permitiendo aislar las clases bajo prueba.</li>
+  <li><b>Maven Surefire Plugin:</b> Encargado de ejecutar automáticamente los tests durante el ciclo de vida del proyecto.</li>
+  <li><b>JaCoCo:</b> Herramienta utilizada para medir la cobertura del código, identificando qué partes del sistema han sido testadas.</li>
+  <li><b>SonarQube:</b> Plataforma de análisis de calidad de código, utilizada para evaluar cobertura, detectar errores y mejorar la mantenibilidad.</li>
+</ul>
+
+
 <hr>
 <h2>Ejecución de los Tests</h2>
 <p>Para ejecutar todas las pruebas del proyecto:</p>
