@@ -408,6 +408,165 @@ También se han desarrollado pruebas para la capa de presentación, verificando 
   <li>Falta de validación en identificadores.</li>
 </ul>
 
+<h2>14. GestorBD</h2>
+
+<h3>Clases de equivalencia</h3>
+<ul>
+  <li>Operación select con entidad existente → devuelve objeto.</li>
+  <li>Operación select con entidad inexistente → devuelve null.</li>
+  <li>selectAll con resultados → devuelve lista de entidades.</li>
+  <li>selectAll sin resultados → devuelve lista vacía.</li>
+  <li>insert de entidad válida → persistencia ejecutada.</li>
+  <li>update de entidad → devuelve entidad actualizada.</li>
+  <li>delete con entidad gestionada → eliminación directa.</li>
+  <li>delete con entidad no gestionada → merge + eliminación.</li>
+  <li>deleteById con id existente → entidad eliminada.</li>
+  <li>deleteById con id inexistente → no se realiza operación.</li>
+</ul>
+
+<h3>Valores límite</h3>
+<ul>
+  <li>ID nulo.</li>
+  <li>ID inexistente.</li>
+  <li>Entidad nula.</li>
+  <li>Lista de entidades vacía.</li>
+</ul>
+
+<h3>Conjetura de errores</h3>
+<ul>
+  <li>NullPointerException si se utiliza una entidad nula.</li>
+  <li>Error en eliminación de entidades no gestionadas.</li>
+  <li>Fallo en consultas si la clase de entidad no está bien definida.</li>
+  <li>Problemas en persistencia si el contexto no está inicializado.</li>
+</ul>
+
+
+<h2>15. EntityDAO</h2>
+
+<h3>Clases de equivalencia</h3>
+<ul>
+  <li>Delegación correcta a GestorBD en todas las operaciones.</li>
+  <li>select devuelve entidad o null.</li>
+  <li>selectAll devuelve lista con resultados o vacía.</li>
+  <li>insert ejecutado correctamente.</li>
+  <li>update devuelve entidad modificada.</li>
+  <li>delete elimina entidad.</li>
+  <li>deleteById elimina entidad por identificador.</li>
+</ul>
+
+<h3>Valores límite</h3>
+<ul>
+  <li>ID nulo.</li>
+  <li>Entidad nula.</li>
+  <li>Lista vacía.</li>
+</ul>
+
+<h3>Conjetura de errores</h3>
+<ul>
+  <li>No inicialización de GestorBD puede provocar fallos.</li>
+  <li>Error en el tipo genérico puede causar problemas en ejecución.</li>
+  <li>Delegación incorrecta de operaciones.</li>
+</ul>
+
+
+<h2>16. UsuarioDAO</h2>
+
+<h3>Clases de equivalencia</h3>
+<ul>
+  <li>Usuario existente con login → devuelve usuario.</li>
+  <li>Usuario inexistente → devuelve null.</li>
+  <li>Consulta válida → devuelve resultado correcto.</li>
+  <li>Consulta sin resultados → lista vacía transformada en null.</li>
+</ul>
+
+<h3>Valores límite</h3>
+<ul>
+  <li>Login nulo.</li>
+  <li>Login vacío.</li>
+  <li>Resultado de consulta vacío.</li>
+</ul>
+
+<h3>Conjetura de errores</h3>
+<ul>
+  <li>Query mal construida puede devolver resultados incorrectos.</li>
+  <li>No controlar resultado vacío puede provocar errores posteriores.</li>
+  <li>Problemas en parámetros de consulta.</li>
+</ul>
+
+
+<h2>17. InmuebleDAO</h2>
+
+<h3>Clases de equivalencia</h3>
+<ul>
+  <li>Búsqueda de inmuebles disponibles con resultados → lista con elementos.</li>
+  <li>Búsqueda sin resultados → lista vacía.</li>
+  <li>Consulta por propietario con resultados → lista de inmuebles.</li>
+  <li>Consulta sin coincidencias → lista vacía.</li>
+</ul>
+
+<h3>Valores límite</h3>
+<ul>
+  <li>Fechas de búsqueda nulas.</li>
+  <li>Fechas iguales.</li>
+  <li>Propietario nulo.</li>
+  <li>Lista de resultados vacía.</li>
+</ul>
+
+<h3>Conjetura de errores</h3>
+<ul>
+  <li>Errores en las condiciones de fechas pueden devolver resultados incorrectos.</li>
+  <li>Problemas en el JOIN con disponibilidades.</li>
+  <li>Query mal construida (nombre de atributos incorrectos).</li>
+  <li>No controlar listas vacías.</li>
+</ul>
+
+
+<h2>18. ReservaDAO</h2>
+
+<h3>Clases de equivalencia</h3>
+<ul>
+  <li>Inquilino con reservas → devuelve lista de reservas.</li>
+  <li>Inquilino sin reservas → lista vacía.</li>
+  <li>Consulta válida → resultados correctos.</li>
+</ul>
+
+<h3>Valores límite</h3>
+<ul>
+  <li>Inquilino nulo.</li>
+  <li>Lista de resultados vacía.</li>
+</ul>
+
+<h3>Conjetura de errores</h3>
+<ul>
+  <li>Parámetro inquilino no válido en query.</li>
+  <li>Error en la consulta puede generar resultados incorrectos.</li>
+  <li>No controlar posibles valores null.</li>
+</ul>
+
+
+<h2>19. SolicitudReservaDAO</h2>
+
+<h3>Clases de equivalencia</h3>
+<ul>
+  <li>Propietario con solicitudes → lista con resultados.</li>
+  <li>Propietario sin solicitudes → lista vacía.</li>
+  <li>Consulta válida → resultados correctos.</li>
+</ul>
+
+<h3>Valores límite</h3>
+<ul>
+  <li>Propietario nulo.</li>
+  <li>Lista vacía.</li>
+</ul>
+
+<h3>Conjetura de errores</h3>
+<ul>
+  <li>Error en la relación inmueble-propietario en la query.</li>
+  <li>Problemas en parámetros de consulta.</li>
+  <li>Resultados incorrectos si la relación no está bien definida.</li>
+</ul>
+
+
 
 </body></html><!--EndFragment-->
 </body>
