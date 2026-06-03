@@ -27,7 +27,7 @@ Adaptabilidad | 20 | 20
 Responsabilidad | 0 | 0
 
 <p> Parte de estos issues de SonarQube, los mas críticos, se corregiran durante el Sprint de Calidad y Testing antes de pasar a pre-producción. 
-    Una vez lanzado el sistema, durante la fase de mantenimiento planificada en: https://github.com/Carloslc17/Oasis/wiki/Plan-de-Mantenimiento , se seguiran revisando y corrigiendo el resto. </p>
+    Una vez lanzado el sistema, durante la fase de mantenimiento planificada en: <a href="https://github.com/Carloslc17/Oasis/wiki/Plan-de-Mantenimiento"> Plan de mantenimiento</a> , se seguiran revisando y corrigiendo el resto. </p>
 
 <h2>Objetivos de calidad</h2>
 
@@ -62,7 +62,7 @@ Persistencia | persistence | Repositorios y acceso a datos con Spring Data JPA
 <ul>
 <li>Suite de pruebas automatizadas ejecutada con cada build mediante <code>mvn test</code>.</li>
 <li>Pruebas unitarias y de integración para los componentes principales.</li>
-<li>Consulta la sección de <a href="https://claude.ai/chat/Testing">Testing</a> para más detalle.</li>
+<li>Consulta la sección de <a href="https://github.com/Carloslc17/Oasis/wiki/Testing">Testing</a> para más detalle.</li>
 </ul>
 <hr>
 <h2>Gestión de Incidencias</h2>
