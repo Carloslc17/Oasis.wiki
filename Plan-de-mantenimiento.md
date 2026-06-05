@@ -34,16 +34,9 @@
 <li>Ejecución regular de los tests con <code>mvn test</code> para detectar regresiones.</li>
 <li>Revisión del código ante cambios significativos en la lógica de negocio.</li>
 </ul>
-<hr>
-<h2>Procedimiento ante un Bug</h2>
-<ol>
-<li>Detectar y reproducir el error.</li>
-<li>Abrir un <strong>issue</strong> en GitHub con la etiqueta <code>bug</code> y descripción del problema.</li>
-<li>Asignarlo al sprint en curso.</li>
-<li>Desarrollar la corrección en una rama específica.</li>
-<li>Verificar que los tests siguen pasando tras la corrección.</li>
-<li>Cerrar el issue una vez validada la solución.</li>
-</ol>
+
+
+
 
 
 
