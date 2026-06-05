@@ -8,14 +8,14 @@
 <h2>Tipos de Mantenimiento</h2>
 <h3>1. Mantenimiento Correctivo</h3>
 <p>Comprende las acciones destinadas a identificar, analizar y corregir errores o defectos detectados durante el uso de la aplicación.</p>
-<ul>
 <p>Las actividades a realizar son</p>
+<ul>
 <li>Corrección de fallos funcionales detectados por los usuarios o el equipo de desarrollo..</li>
 <li>Resolución de errores que afecten al rendimiento o la estabilidad del sistema..</li>
 <li>Corrección de problemas relacionados con la gestión de datos o la interfaz de usuario.</li>
 <li>Validación de las correcciones mediante pruebas antes de su despliegue.</li>
 </ul>
-<p> El objetivo de este mantenimiento es restablecer el funcionamiento normal de la aplicación cuando se produzca una incidencia. </p>
+<p>El objetivo de este mantenimiento es restablecer el funcionamiento normal de la aplicación cuando se produzca una incidencia. </p>
 
 <h3>2. Mantenimiento Evolutivo</h3>
 <p>Incluye las modificaciones orientadas a ampliar o mejorar las funcionalidades existentes de la aplicación para adaptarlas a nuevas necesidades de los usuarios o del negocio.</p>
