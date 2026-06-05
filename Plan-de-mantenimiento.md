@@ -44,16 +44,8 @@
 <li>Verificar que los tests siguen pasando tras la corrección.</li>
 <li>Cerrar el issue una vez validada la solución.</li>
 </ol>
-<hr>
-<h2>Dependencias Clave a Mantener</h2>
 
-Dependencia | Versión actual | Notas
--- | -- | --
-Java | 21 | LTS — versión estable recomendada
-Spring Boot | Ver pom.xml | Revisar actualizaciones de seguridad
-Apache Derby | Ver pom.xml | Base de datos embebida para desarrollo local
-Thymeleaf | Ver pom.xml | Motor de plantillas frontend
-Maven | - | Herramienta de build y gestión de dependencias
+
 
 </body></html><!--EndFragment-->
 </body>
