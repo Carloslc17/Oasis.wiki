@@ -64,13 +64,7 @@ Persistencia | persistence | Repositorios y acceso a datos con Spring Data JPA
 <li>Pruebas unitarias y de integración para los componentes principales.</li>
 <li>Consulta la sección de <a href="https://github.com/Carloslc17/Oasis/wiki/Testing">Testing</a> para más detalle.</li>
 </ul>
-<hr>
-<h2>Gestión de Incidencias</h2>
-<ul>
-<li>Los <strong>bugs</strong> detectados se registran como issues con la etiqueta <code>bug</code> en GitHub.</li>
-<li>Ejemplo: issue <a href="https://github.com/Carloslc17/Oasis/issues/8">#8</a> — <em>Corregir fallo al cargar HTML</em>, detectado y resuelto durante el Sprint 2.</li>
-<li>Todos los bugs registrados han sido resueltos antes del cierre de su sprint correspondiente.</li>
-</ul>
+
 <hr>
 <h2>Revisión de Código</h2>
 <ul>
