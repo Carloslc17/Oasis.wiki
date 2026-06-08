@@ -32,9 +32,10 @@ Ampliación del sistema de búsqueda de alquileres con filtros avanzados que per
 Implementación de parte del módulo de reservas: el inquilino puede seleccionar una propiedad e iniciar el proceso de reserva.
 
 ### #15 — Problemas al iniciar sesión
+Corrección de un problema al iniciar sesión en la aplicación. 
 
 ### #18 — Implementar lista de deseos
-
+Implementación de la lista de deseos. Los inquilinos pueden añadir sus inmuebles deseados a esta lista para verlos mas adelante.
 ---
 
 ## Estado del Sprint
