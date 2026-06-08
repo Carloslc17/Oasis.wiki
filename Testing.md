@@ -54,7 +54,7 @@ Maven Surefire Plugin | Ejecución y reporte de los tests en el build
 También se han desarrollado pruebas para la capa de presentación, verificando el flujo de interacción usuario-sistema</p>
 <p>Las entidades no han sido testeadas en su totalidad. Solo han sido testeadas aquellas entidades que tienen operaciones mas alla de getters y setters</p>
 
-<h2>1. GestorUsuarios</h2>
+<h2>1.1 GestorUsuarios</h2>
 
 <h3>Clases de equivalencia</h3>
 <ul>
@@ -82,7 +82,7 @@ También se han desarrollado pruebas para la capa de presentación, verificando 
 </ul>
 
 
-<h2>2. GestorInmuebles</h2>
+<h2>1.2 GestorInmuebles</h2>
 
 <h3>Clases de equivalencia</h3>
 <ul>
@@ -109,7 +109,7 @@ También se han desarrollado pruebas para la capa de presentación, verificando 
 </ul>
 
 
-<h2>3. GestorBusquedas</h2>
+<h2>1.3 GestorBusquedas</h2>
 
 <h3>Clases de equivalencia</h3>
 <ul>
@@ -138,7 +138,7 @@ También se han desarrollado pruebas para la capa de presentación, verificando 
 </ul>
 
 
-<h2>4. GestorReservas</h2>
+<h2>1.4 GestorReservas</h2>
 
 <h3>Clases de equivalencia</h3>
 <ul>
@@ -166,7 +166,7 @@ También se han desarrollado pruebas para la capa de presentación, verificando 
 </ul>
 
 
-<h2>5. GestorNotificaciones</h2>
+<h2>1.5 GestorNotificaciones</h2>
 
 <h3>Clases de equivalencia</h3>
 <ul>
@@ -193,7 +193,7 @@ También se han desarrollado pruebas para la capa de presentación, verificando 
 </ul>
 
 
-<h2>6. GestorPagos</h2>
+<h2>1.6 GestorPagos</h2>
 
 <h3>Clases de equivalencia</h3>
 <ul>
@@ -219,7 +219,7 @@ También se han desarrollado pruebas para la capa de presentación, verificando 
   <li>Problemas con el tipo de usuario.</li>
 </ul>
 
-<h2>7. Entidad Reserva</h2>
+<h2>2.1 Entidad Reserva</h2>
 
 <h3>Clases de equivalencia</h3>
 <ul>
@@ -248,7 +248,7 @@ También se han desarrollado pruebas para la capa de presentación, verificando 
   <li>Problemas en los límites del intervalo (inicio/fin) podrían provocar errores si no se consideran correctamente.</li>
 </ul>
 
-<h2>8. VentanaRegistro</h2>
+<h2>3.1 VentanaRegistro</h2>
 
 <h3>Clases de equivalencia</h3>
 <ul>
@@ -275,7 +275,7 @@ También se han desarrollado pruebas para la capa de presentación, verificando 
 </ul>
 
 
-<h2>9. VentanaBusqueda</h2>
+<h2>3.2 VentanaBusqueda</h2>
 
 <h3>Clases de equivalencia</h3>
 <ul>
@@ -303,7 +303,7 @@ También se han desarrollado pruebas para la capa de presentación, verificando 
 </ul>
 
 
-<h2>10. VentanaAltaInmuebles</h2>
+<h2>3.3 VentanaAltaInmuebles</h2>
 
 <h3>Clases de equivalencia</h3>
 <ul>
@@ -331,7 +331,7 @@ También se han desarrollado pruebas para la capa de presentación, verificando 
 </ul>
 
 
-<h2>11. VentanaReservas</h2>
+<h2>3.4 VentanaReservas</h2>
 
 <h3>Clases de equivalencia</h3>
 <ul>
@@ -360,7 +360,7 @@ También se han desarrollado pruebas para la capa de presentación, verificando 
 </ul>
 
 
-<h2>12. VentanaPago</h2>
+<h2>3.5 VentanaPago</h2>
 
 <h3>Clases de equivalencia</h3>
 <ul>
@@ -385,7 +385,7 @@ También se han desarrollado pruebas para la capa de presentación, verificando 
 </ul>
 
 
-<h2>13. VentanaConfirmacionReservas</h2>
+<h2>3.6 VentanaConfirmacionReservas</h2>
 
 <h3>Clases de equivalencia</h3>
 <ul>
@@ -407,7 +407,7 @@ También se han desarrollado pruebas para la capa de presentación, verificando 
   <li>Falta de validación en identificadores.</li>
 </ul>
 
-<h2>14. GestorBD</h2>
+<h2>4.1 GestorBD</h2>
 
 <h3>Clases de equivalencia</h3>
 <ul>
@@ -440,7 +440,7 @@ También se han desarrollado pruebas para la capa de presentación, verificando 
 </ul>
 
 
-<h2>15. EntityDAO</h2>
+<h2>4.2 EntityDAO</h2>
 
 <h3>Clases de equivalencia</h3>
 <ul>
@@ -468,7 +468,7 @@ También se han desarrollado pruebas para la capa de presentación, verificando 
 </ul>
 
 
-<h2>16. UsuarioDAO</h2>
+<h2>4.3 UsuarioDAO</h2>
 
 <h3>Clases de equivalencia</h3>
 <ul>
@@ -493,7 +493,7 @@ También se han desarrollado pruebas para la capa de presentación, verificando 
 </ul>
 
 
-<h2>17. InmuebleDAO</h2>
+<h2>4.4 InmuebleDAO</h2>
 
 <h3>Clases de equivalencia</h3>
 <ul>
@@ -520,7 +520,7 @@ También se han desarrollado pruebas para la capa de presentación, verificando 
 </ul>
 
 
-<h2>18. ReservaDAO</h2>
+<h2>4.5 ReservaDAO</h2>
 
 <h3>Clases de equivalencia</h3>
 <ul>
@@ -543,7 +543,7 @@ También se han desarrollado pruebas para la capa de presentación, verificando 
 </ul>
 
 
-<h2>19. SolicitudReservaDAO</h2>
+<h2>4.6 SolicitudReservaDAO</h2>
 
 <h3>Clases de equivalencia</h3>
 <ul>
