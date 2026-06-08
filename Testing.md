@@ -48,6 +48,35 @@ Spring Boot Test | Utilidades para pruebas de integración con contexto Spring
 Spring Security Test | Pruebas de endpoints con autenticación simulada
 Maven Surefire Plugin | Ejecución y reporte de los tests en el build
 
+
+<h2>Herramientas de cobertura y ejecución</h2>
+
+<h3>Maven Surefire Plugin</h3>
+<p>
+El plugin Maven Surefire se encarga de la ejecución automática de las pruebas unitarias durante el ciclo de vida del proyecto. 
+Permite ejecutar todos los tests definidos en el directorio <code>src/test/java</code> y generar informes detallados sobre el estado de las pruebas.
+</p>
+
+<p>
+Los resultados de la ejecución se almacenan en:
+</p>
+<pre><code>target/surefire-reports/</code></pre>
+
+<h3>JaCoCo</h3>
+<p>
+JaCoCo es la herramienta utilizada para medir la cobertura del código. Permite identificar qué partes del sistema han sido ejecutadas durante las pruebas, facilitando la detección de código no cubierto.
+</p>
+
+<p>
+Tras la ejecución de los tests, JaCoCo genera un informe visual accesible en:
+</p>
+<pre><code>target/site/jacoco/index.html</code></pre>
+
+<p>
+Este informe muestra métricas como líneas cubiertas, ramas ejecutadas y métodos testados, permitiendo evaluar la calidad del testing realizado.
+</p>
+
+
 <h1>Diseño de pruebas</h1>
 
 <p>Se ha priorizado el testing de la capa de dominio (gestores), ya que contienen la lógica principal del sistema.
