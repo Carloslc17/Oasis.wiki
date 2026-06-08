@@ -26,6 +26,8 @@ Intencionalidad | 21 | 21
 Adaptabilidad | 20 | 20
 Responsabilidad | 0 | 0
 
+---
+
 <p> Parte de estos issues de SonarQube, los mas críticos, se corregiran durante el Sprint de Calidad y Testing antes de pasar a pre-producción. 
     Una vez lanzado el sistema, durante la fase de mantenimiento planificada en: <a href="https://github.com/Carloslc17/Oasis/wiki/Plan-de-Mantenimiento"> Plan de mantenimiento</a> , se seguiran revisando y corrigiendo el resto. </p>
 
