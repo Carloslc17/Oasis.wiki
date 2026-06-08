@@ -1,8 +1,7 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1>Calidad</h1>
-<h2>Criterios de Calidad</h2>
-<p>El proyecto <strong>Oasis</strong> aplica una serie de criterios y prácticas para garantizar la calidad del código y del producto entregado.</p>
+
 <h2>Análisis de código</h2>
 <p>La principal herramienta utilizada para evaluar la calidad del proyecto es SonarQube/SonarCloud, integrada en el proceso de desarrollo para analizar automáticamente el código fuente.
 
