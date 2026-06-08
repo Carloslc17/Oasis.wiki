@@ -28,6 +28,14 @@ Responsabilidad | 0 | 0
 
 ---
 
+<ul>
+<li> Intencionalidad: Problemas donde el código no expresa bien lo que hace </li>
+<li> Consistencia: Problemas de uniformidad del código, el código funciona pero no esta bien organizado o no es uniforme </li>
+<li> Responsabilidad: Problemas de diseño. Una clase hace cosas que no deberia </li>
+<li> Adaptabilidad: Problemas que dificultan modificar el sistema en un futuro </li>
+
+</ul>
+
 <p> Parte de estos issues de SonarQube, los mas críticos, se corregiran durante el Sprint de Calidad y Testing antes de pasar a pre-producción. 
     Una vez lanzado el sistema, durante la fase de mantenimiento planificada en: <a href="https://github.com/Carloslc17/Oasis/wiki/Plan-de-Mantenimiento"> Plan de mantenimiento</a> , se seguiran revisando y corrigiendo el resto. </p>
 
