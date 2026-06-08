@@ -36,6 +36,7 @@ Corrección de un problema al iniciar sesión en la aplicación.
 
 ### #18 — Implementar lista de deseos
 Implementación de la lista de deseos. Los inquilinos pueden añadir sus inmuebles deseados a esta lista para verlos mas adelante.
+
 ---
 
 ## Estado del Sprint
