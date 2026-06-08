@@ -62,6 +62,8 @@ Los resultados de la ejecución se almacenan en:
 </p>
 <pre><code>target/surefire-reports/</code></pre>
 
+---
+
 <h3>JaCoCo</h3>
 <p>
 JaCoCo es la herramienta utilizada para medir la cobertura del código. Permite identificar qué partes del sistema han sido ejecutadas durante las pruebas, facilitando la detección de código no cubierto.
@@ -71,11 +73,9 @@ JaCoCo es la herramienta utilizada para medir la cobertura del código. Permite 
 Tras la ejecución de los tests, JaCoCo genera un informe visual accesible en:
 </p>
 <pre><code>target/site/jacoco/index.html</code></pre>
-
 <p>
 Este informe muestra métricas como líneas cubiertas, ramas ejecutadas y métodos testados, permitiendo evaluar la calidad del testing realizado.
 </p>
-
 
 <h1>Diseño de pruebas</h1>
 
