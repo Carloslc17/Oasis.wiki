@@ -42,9 +42,10 @@
 <p>El objetivo es garantizar que la aplicación continúe funcionando correctamente en entornos tecnológicos actualizados.</p>
 
 <h3>4. Mantenimiento Preventivo</h3>
-<p>Consiste en la realización de acciones periódicas destinadas a reducir la probabilidad de aparición de errores futuros y mejorar la mantenibilidad del sistema.</p>
+<p>Consiste en la realización de acciones periódicas destinadas a reducir la probabilidad de aparición de errores futuros y mejorar la mantenibilidad del sistema. Basado en las recomendaciones de SonarQube</p>
 <p>Las actividades preventivas incluyen:</p>
 <ul>
+<li>Correción de issues de SonarQube.</li>
 <li>Revisión periódica del código fuente.</li>
 <li>Refactorización de componentes que presenten alta complejidad o duplicidad.</li>
 <li>Ejecución regular de pruebas</li>
