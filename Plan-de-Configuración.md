@@ -82,11 +82,11 @@ Los elementos de configuración del proyecto Oasis se identifican y organizan de
 
 ## 3. Responsabilidades y Autoridades
 
-> **CEO / Responsable Principal del Proyecto: Mario Castro Hernández**
+> **CEO / Responsable Principal del Proyecto: Carlos López Cabello**
 
 ### Control de Configuración
 
-El CCB está formado por el equipo de desarrollo al completo. Todo cambio crítico en la configuración debe ser acordado por consenso del equipo antes de aprobarse y aplicarse. El responsable final de la aprobación es **Mario Castro Hernández**.
+El CCB está formado por el equipo de desarrollo al completo. Todo cambio crítico en la configuración debe ser acordado por consenso del equipo antes de aprobarse y aplicarse. El responsable final de la aprobación es **Carlos López Cabello**.
 
 ### Equipo de Desarrollo
 
@@ -94,22 +94,22 @@ Responsable de implementar y documentar los cambios, garantizar la integridad de
 
 | Miembro | Área principal |
 |---|---|
-| Mario Castro Hernández | CEO, Control de Configuración, Control de Calidad |
-| Javier Calvo Díez | Desarrollo, Testing y Pruebas |
-| Alberto Corroto Fernández | Desarrollo |
-| Álvaro Rayo Gallego | Desarrollo, Testing y Pruebas |
+| Carlos López Cabello | CEO, Product Owner, Scrum Master |
+| Gustavo Tacuri Laura | Desarrollo |
+| Dario Gómez del Mazo | Desarrollo |
+| Pablo Rico Cabello |  |
 
 ### Control de Calidad
 
 Responsable de garantizar que el código producido cumple los principios básicos de desarrollo software: **LoB**, **DRY**, **SoC** y derivados. También se encarga de evitar código muerto, variables no usadas y variables globales innecesarias, apoyándose en los informes de **SonarQube**.
 
-**Responsable:** Mario Castro Hernández
+**Responsable:** Carlos López Cabello
 
 ### Testing y Pruebas
 
 Responsable de diseñar y ejecutar los tests necesarios para verificar el correcto funcionamiento de las distintas capas del sistema. Los errores detectados se almacenan en los logs de JaCoCo/Surefire para que el equipo de desarrollo pueda corregirlos.
 
-**Responsables:** Javier Calvo Díez, Álvaro Rayo Gallego
+**Responsables:** Carlos López Cabello
 
 ---
 
@@ -123,6 +123,7 @@ El proyecto sigue una **metodología ágil Scrum**, con entregas incrementales o
 | `release` | Pre-producción, paso previo antes de fusionar en `master` |
 | `development` | Implementaciones activas y en pruebas |
 | `feature/*` | Desarrollo de nuevas funcionalidades |
+| `bugfix/*` | Resolución de errores durante la etapa de construcción |
 | `hotfix/*` | Resolución de errores críticos en producción |
 | `mantenimiento` | Corrección de issues de Sonar y mejora de mantenibilidad |
 
@@ -180,7 +181,7 @@ El proyecto utiliza versionado semántico `vX.Y.Z`. Cada nuevo tag en `master` d
 | Base de datos | Apache Derby |
 | Cobertura de tests | JaCoCo |
 | Calidad de código | SonarQube |
-| Seguimiento de tareas | Kanban |
+| Seguimiento de tareas | Tablero Scrum |
 
 ---
 
