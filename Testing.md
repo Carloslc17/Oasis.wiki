@@ -76,6 +76,7 @@ Tras la ejecución de los tests, JaCoCo genera un informe visual accesible en:
 <p>
 Este informe muestra métricas como líneas cubiertas, ramas ejecutadas y métodos testados, permitiendo evaluar la calidad del testing realizado.
 </p>
+<img width="1441" height="283" alt="Captura de pantalla 2026-05-29 194653" src="https://github.com/user-attachments/assets/876132cb-02d1-408b-b744-463dbfce2bd6" />
 
 <h1>Diseño de pruebas</h1>
 
