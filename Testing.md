@@ -85,7 +85,7 @@ También se han desarrollado pruebas para la capa de presentación, verificando 
 <p>Las entidades no han sido testeadas en su totalidad. Solo han sido testeadas aquellas entidades que tienen operaciones mas alla de getters y setters</p>
 
 <h2>1.1 — GestorUsuarios</h2>
-
+---
 <h3>Clases de equivalencia</h3>
 <ul>
   <li>Usuario existente.</li>
@@ -113,7 +113,7 @@ También se han desarrollado pruebas para la capa de presentación, verificando 
 
 
 <h2>1.2 — GestorInmuebles</h2>
-
+---
 <h3>Clases de equivalencia</h3>
 <ul>
   <li>Usuario no existe.</li>
@@ -140,7 +140,7 @@ También se han desarrollado pruebas para la capa de presentación, verificando 
 
 
 <h2>1.3 — GestorBusquedas</h2>
-
+---
 <h3>Clases de equivalencia</h3>
 <ul>
   <li>Fechas válidas.</li>
@@ -169,7 +169,7 @@ También se han desarrollado pruebas para la capa de presentación, verificando 
 
 
 <h2>1.4 — GestorReservas</h2>
-
+---
 <h3>Clases de equivalencia</h3>
 <ul>
   <li>Disponibilidad no existe.</li>
@@ -197,7 +197,7 @@ También se han desarrollado pruebas para la capa de presentación, verificando 
 
 
 <h2>1.5 — GestorNotificaciones</h2>
-
+---
 <h3>Clases de equivalencia</h3>
 <ul>
   <li>Usuario no existe.</li>
@@ -224,7 +224,7 @@ También se han desarrollado pruebas para la capa de presentación, verificando 
 
 
 <h2>1.6 — GestorPagos</h2>
-
+---
 <h3>Clases de equivalencia</h3>
 <ul>
   <li>Disponibilidad no existe.</li>
