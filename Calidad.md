@@ -22,9 +22,9 @@ El análisis realizado permite detectar:
 
 Tipo error | Cantidad | Final
 -- | -- | --
-Consistencia | 68 | 68
-Intencionalidad | 21 | 21
-Adaptabilidad | 20 | 20
+Consistencia | 68 | 27
+Intencionalidad | 21 | 1
+Adaptabilidad | 20 | 0
 Responsabilidad | 0 | 0
 
 ---
