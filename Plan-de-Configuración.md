@@ -109,7 +109,7 @@ Responsable de garantizar que el código producido cumple los principios básico
 
 Responsable de diseñar y ejecutar los tests necesarios para verificar el correcto funcionamiento de las distintas capas del sistema. Los errores detectados se almacenan en los logs de JaCoCo/Surefire para que el equipo de desarrollo pueda corregirlos.
 
-**Responsables:** Carlos López Cabello
+**Responsable:** Carlos López Cabello
 
 ---
 
