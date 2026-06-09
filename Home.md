@@ -75,8 +75,8 @@ mvn test
 1. **[[Metodología de Desarrollo]](Metodología-de-Desarrollo)** — Cómo se ha organizado y llevado a cabo el desarrollo del proyecto.
 2. **[[Objetivos del Proyecto]](Objetivos-del-Proyecto)** — Objetivos funcionales y no funcionales definidos para la aplicación.
 3. **[[Calidad]](Calidad)** — Métricas y criterios de calidad aplicados al proyecto.
-4. **[[Plan de Mantenimiento]](Plan-de-Mantenimiento)** — Estrategia de mantenimiento de la aplicación.
-5. **[[Testing]](Testing)** — Pruebas realizadas sobre la aplicación.
+4. **[[Testing]](Testing)** — Pruebas realizadas sobre la aplicación.
+5. **[[Plan de Mantenimiento]](Plan-de-Mantenimiento)** — Estrategia de mantenimiento de la aplicación.
 6. **SPRINTs** — Documentación de cada sprint del desarrollo:
    - [[SPRINT 1]](SPRINT-1)
    - [[SPRINT 2]](SPRINT-2)
