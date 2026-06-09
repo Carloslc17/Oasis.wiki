@@ -45,7 +45,7 @@ Las herramientas y sistemas con los que interactúa el proyecto son:
 | **SonarQube** | Análisis estático de calidad del código |
 | **JaCoCo** | Cobertura de código en las pruebas |
 | **JUnit 5 (Jupiter)** | Framework de pruebas unitarias |
-| **Kanban** | Gestión de tareas y funcionalidades pendientes |
+| **Scrum** | Gestión de tareas y funcionalidades pendientes |
 
 ### Términos Claves
 
