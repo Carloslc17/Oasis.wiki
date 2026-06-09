@@ -915,7 +915,275 @@ También se han desarrollado pruebas para la capa de presentación, verificando 
 </tr>
 </table>
 
+<h2>3.1 — VentanaRegistro</h2>
 
+<table>
+<tr>
+<th>ID</th>
+<th>Caso de Prueba</th>
+<th>Entrada</th>
+<th>Resultado Esperado</th>
+</tr>
+
+<tr>
+<td>VR-01</td>
+<td>Mostrar pantalla registro</td>
+<td>Abrir vista</td>
+<td>Vista cargada</td>
+</tr>
+
+<tr>
+<td>VR-02</td>
+<td>Mostrar formulario propietario</td>
+<td>Seleccionar propietario</td>
+<td>Formulario mostrado</td>
+</tr>
+
+<tr>
+<td>VR-03</td>
+<td>Registrar propietario válido</td>
+<td>Datos válidos</td>
+<td>Registro correcto</td>
+</tr>
+
+<tr>
+<td>VR-04</td>
+<td>Registrar propietario con error</td>
+<td>Datos inválidos</td>
+<td>Mensaje de error</td>
+</tr>
+
+<tr>
+<td>VR-05</td>
+<td>Mostrar formulario inquilino</td>
+<td>Seleccionar inquilino</td>
+<td>Formulario mostrado</td>
+</tr>
+
+<tr>
+<td>VR-06</td>
+<td>Registrar inquilino válido</td>
+<td>Datos válidos</td>
+<td>Registro correcto</td>
+</tr>
+
+<tr>
+<td>VR-07</td>
+<td>Mostrar login</td>
+<td>Navegación</td>
+<td>Vista login mostrada</td>
+</tr>
+</table>
+
+<h2>3.2 — VentanaBusqueda</h2>
+
+<table>
+<tr>
+<th>ID</th>
+<th>Caso de Prueba</th>
+<th>Entrada</th>
+<th>Resultado Esperado</th>
+</tr>
+
+<tr>
+<td>VB-01</td>
+<td>Mostrar búsqueda</td>
+<td>Abrir vista</td>
+<td>Vista cargada</td>
+</tr>
+
+<tr>
+<td>VB-02</td>
+<td>Buscar con fechas inválidas</td>
+<td>Fechas incorrectas</td>
+<td>Error</td>
+</tr>
+
+<tr>
+<td>VB-03</td>
+<td>Buscar correctamente</td>
+<td>Fechas válidas</td>
+<td>Resultados mostrados</td>
+</tr>
+
+<tr>
+<td>VB-04</td>
+<td>Añadir favorito sin sesión</td>
+<td>Usuario null</td>
+<td>Error</td>
+</tr>
+
+<tr>
+<td>VB-05</td>
+<td>Añadir favorito válido</td>
+<td>Datos válidos</td>
+<td>Favorito añadido</td>
+</tr>
+
+<tr>
+<td>VB-06</td>
+<td>Ver favoritos</td>
+<td>Usuario válido</td>
+<td>Lista mostrada</td>
+</tr>
+</table>
+
+
+<h2>3.3 — VentanaAltaInmuebles</h2>
+
+<table>
+<tr>
+<th>ID</th>
+<th>Caso de Prueba</th>
+<th>Entrada</th>
+<th>Resultado Esperado</th>
+</tr>
+
+<tr>
+<td>VAI-01</td>
+<td>Mostrar formulario inmueble</td>
+<td>Abrir vista</td>
+<td>Formulario mostrado</td>
+</tr>
+
+<tr>
+<td>VAI-02</td>
+<td>Registrar inmueble</td>
+<td>Datos válidos</td>
+<td>Inmueble registrado</td>
+</tr>
+
+<tr>
+<td>VAI-03</td>
+<td>Mostrar mis inmuebles</td>
+<td>Usuario válido</td>
+<td>Lista mostrada</td>
+</tr>
+
+<tr>
+<td>VAI-04</td>
+<td>Mostrar formulario disponibilidad</td>
+<td>Selección inmueble</td>
+<td>Formulario mostrado</td>
+</tr>
+
+<tr>
+<td>VAI-05</td>
+<td>Registrar disponibilidad</td>
+<td>Datos válidos</td>
+<td>Disponibilidad añadida</td>
+</tr>
+
+<tr>
+<td>VAI-06</td>
+<td>Eliminar inmueble</td>
+<td>Inmueble existente</td>
+<td>Eliminado</td>
+</tr>
+</table>
+
+<h2>3.4 — VentanaReservas</h2>
+
+<table>
+<tr>
+<th>ID</th>
+<th>Caso de Prueba</th>
+<th>Entrada</th>
+<th>Resultado Esperado</th>
+</tr>
+
+<tr>
+<td>VRE-01</td>
+<td>Mostrar formulario reserva</td>
+<td>Abrir vista</td>
+<td>Vista cargada</td>
+</tr>
+
+<tr>
+<td>VRE-02</td>
+<td>Reservar sin sesión</td>
+<td>Usuario null</td>
+<td>Error</td>
+</tr>
+
+<tr>
+<td>VRE-03</td>
+<td>Reserva directa</td>
+<td>Datos válidos</td>
+<td>Reserva creada</td>
+</tr>
+
+<tr>
+<td>VRE-04</td>
+<td>Solicitud correcta</td>
+<td>Datos válidos</td>
+<td>Solicitud enviada</td>
+</tr>
+
+<tr>
+<td>VRE-05</td>
+<td>Solicitud con error</td>
+<td>Datos inválidos</td>
+<td>Error mostrado</td>
+</tr>
+
+<tr>
+<td>VRE-06</td>
+<td>Mostrar reservas</td>
+<td>Usuario válido</td>
+<td>Reservas mostradas</td>
+</tr>
+
+<tr>
+<td>VRE-07</td>
+<td>Ver solicitudes</td>
+<td>Propietario válido</td>
+<td>Solicitudes mostradas</td>
+</tr>
+</table>
+
+<h2>3.5 — VentanaPago</h2>
+
+<table>
+<tr>
+<th>ID</th>
+<th>Caso de Prueba</th>
+<th>Entrada</th>
+<th>Resultado Esperado</th>
+</tr>
+
+<tr>
+<td>VP-01</td>
+<td>Mostrar formulario pago</td>
+<td>Abrir vista</td>
+<td>Formulario mostrado</td>
+</tr>
+
+<tr>
+<td>VP-02</td>
+<td>Completar pago</td>
+<td>Datos válidos</td>
+<td>Pago realizado</td>
+</tr>
+</table>
+
+<h2>3.6 — VentanaConfirmacionReservas</h2>
+
+<table>
+<tr>
+<th>ID</th>
+<th>Caso de Prueba</th>
+<th>Entrada</th>
+<th>Resultado Esperado</th>
+</tr>
+
+<tr>
+<td>VCR-01</td>
+<td>Mostrar solicitud de reserva</td>
+<td>Abrir vista</td>
+<td>Solicitud mostrada</td>
+</tr>
+</table>
 
 </body></html><!--EndFragment-->
 </body>
