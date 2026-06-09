@@ -1,8 +1,6 @@
 # Plan de Configuración — Proyecto Oasis
 
-*Ingeniería del Software II · Universidad de Castilla-La Mancha*
 
-**Integrantes:** Mario Castro Hernández, Javier Calvo Díez, Alberto Corroto Fernández, Álvaro Rayo Gallego
 
 ---
 
