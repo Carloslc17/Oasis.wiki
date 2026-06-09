@@ -74,6 +74,7 @@ mvn test
 
 1. **[[Metodología de Desarrollo]](Metodología-de-Desarrollo)** — Cómo se ha organizado y llevado a cabo el desarrollo del proyecto.
 2. **[[Objetivos del Proyecto]](Objetivos-del-Proyecto)** — Objetivos funcionales y no funcionales definidos para la aplicación.
+3. **[[Plan Gestión de la configuración]](Plan-Gestión-Configuración)** — Como se identifican y controlan los componentes del proyecto.
 3. **[[Calidad]](Calidad)** — Métricas y criterios de calidad aplicados al proyecto.
 4. **[[Testing]](Testing)** — Pruebas realizadas sobre la aplicación.
 5. **[[Plan de Mantenimiento]](Plan-de-Mantenimiento)** — Estrategia de mantenimiento de la aplicación.
