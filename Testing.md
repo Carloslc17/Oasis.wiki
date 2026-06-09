@@ -596,9 +596,8 @@ También se han desarrollado pruebas para la capa de presentación, verificando 
 </ul>
 
 <h1>Casos de prueba</h1>
----
 
-<h2>GestorUsuarios</h2>
+<h2>1.1 — GestorUsuarios</h2>
 
 <table>
 <tr>
@@ -630,7 +629,7 @@ También se han desarrollado pruebas para la capa de presentación, verificando 
 </tr>
 </table>
 
-<h2>GestorInmuebles</h2>
+<h2>1.2 — GestorInmuebles</h2>
 
 <table>
 <tr>
@@ -690,7 +689,7 @@ También se han desarrollado pruebas para la capa de presentación, verificando 
 </tr>
 </table>
 
-<h2>GestorBusquedas</h2>
+<h2>1.3 — GestorBusquedas</h2>
 
 <table>
 <tr>
@@ -757,7 +756,7 @@ También se han desarrollado pruebas para la capa de presentación, verificando 
 </tr>
 </table>
 
-<h2>GestorReservas</h2>
+<h2>1.4 — GestorReservas</h2>
 
 <table>
 <tr>
@@ -838,7 +837,7 @@ También se han desarrollado pruebas para la capa de presentación, verificando 
 </tr>
 </table>
 
-<h2>GestorPagos</h2>
+<h2>1.5 — GestorPagos</h2>
 
 <table>
 <tr>
@@ -877,7 +876,7 @@ También se han desarrollado pruebas para la capa de presentación, verificando 
 </tr>
 </table>
 
-<h2>GestorNotificaciones</h2>
+<h2>1.6 — GestorNotificaciones</h2>
 
 <table>
 <tr>
