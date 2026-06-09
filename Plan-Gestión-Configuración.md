@@ -1,4 +1,4 @@
-# Plan de Configuración — Proyecto Oasis
+# Plan de Gestión de la Configuración — Proyecto Oasis
 
 
 
