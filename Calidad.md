@@ -18,6 +18,8 @@ El análisis realizado permite detectar:
 
 <h2>Resultados</h2>
 
+<img width="1203" height="226" alt="Captura de pantalla 2026-06-09 182722" src="https://github.com/user-attachments/assets/3ba70076-2e5d-4074-acb2-887679ec3b0d" />
+
 Tipo error | Cantidad | Final
 -- | -- | --
 Consistencia | 68 | 68
