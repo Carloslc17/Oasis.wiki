@@ -438,7 +438,6 @@ También se han desarrollado pruebas para la capa de presentación, verificando 
 </ul>
 
 <h2>4.1 — GestorBD</h2>
-<h3>4.1 — GestorBD (Operaciones CRUD Generales)</h3>
 <table>
   <tr><th>ID</th><th>Caso de Prueba</th><th>Entrada</th><th>Resultado Esperado</th></tr>
   <tr><td>GBD-01</td><td>Seleccionar entidad existente</td><td>ID válido</td><td>Objeto entidad retornado</td></tr>
@@ -483,6 +482,12 @@ También se han desarrollado pruebas para la capa de presentación, verificando 
 
 
 <h2>4.2 — EntityDAO</h2>
+<table>
+  <tr><th>ID</th><th>Caso de Prueba</th><th>Entrada</th><th>Resultado Esperado</th></tr>
+  <tr><td>EDAO-01</td><td>Delegar selección a GestorBD</td><td>ID válido</td><td>Entidad retornada</td></tr>
+  <tr><td>EDAO-02</td><td>Delegar inserción</td><td>Objeto entidad</td><td>Operación ejecutada</td></tr>
+  <tr><td>EDAO-03</td><td>Delegar eliminación</td><td>ID válido</td><td>Entidad eliminada</td></tr>
+</table>
 
 <h3>Clases de equivalencia</h3>
 <ul>
@@ -511,6 +516,12 @@ También se han desarrollado pruebas para la capa de presentación, verificando 
 
 
 <h2>4.3 — UsuarioDAO</h2>
+<table>
+  <tr><th>ID</th><th>Caso de Prueba</th><th>Entrada</th><th>Resultado Esperado</th></tr>
+  <tr><td>UDAO-01</td><td>Buscar usuario por login existente</td><td>Login registrado</td><td>Objeto Usuario retornado</td></tr>
+  <tr><td>UDAO-02</td><td>Buscar usuario por login inexistente</td><td>Login no registrado</td><td>null</td></tr>
+  <tr><td>UDAO-03</td><td>Buscar con login nulo</td><td>null</td><td>Error / null</td></tr>
+</table>
 
 <h3>Clases de equivalencia</h3>
 <ul>
@@ -536,6 +547,13 @@ También se han desarrollado pruebas para la capa de presentación, verificando 
 
 
 <h2>4.4 — InmuebleDAO</h2>
+<table>
+  <tr><th>ID</th><th>Caso de Prueba</th><th>Entrada</th><th>Resultado Esperado</th></tr>
+  <tr><td>IDAO-01</td><td>Buscar disponibles con resultados</td><td>Fechas rango válido</td><td>Lista de inmuebles</td></tr>
+  <tr><td>IDAO-02</td><td>Buscar disponibles sin resultados</td><td>Fechas sin inmuebles</td><td>Lista vacía</td></tr>
+  <tr><td>IDAO-03</td><td>Buscar inmuebles por propietario</td><td>ID propietario</td><td>Lista de inmuebles</td></tr>
+  <tr><td>IDAO-04</td><td>Buscar inmuebles propietario sin datos</td><td>Propietario nuevo</td><td>Lista vacía</td></tr>
+</table>
 
 <h3>Clases de equivalencia</h3>
 <ul>
@@ -563,6 +581,12 @@ También se han desarrollado pruebas para la capa de presentación, verificando 
 
 
 <h2>4.5 — ReservaDAO</h2>
+<table>
+  <tr><th>ID</th><th>Caso de Prueba</th><th>Entrada</th><th>Resultado Esperado</th></tr>
+  <tr><td>RDAO-01</td><td>Obtener reservas de inquilino</td><td>ID inquilino con reservas</td><td>Lista de reservas</td></tr>
+  <tr><td>RDAO-02</td><td>Obtener reservas de inquilino nuevo</td><td>ID inquilino sin reservas</td><td>Lista vacía</td></tr>
+  <tr><td>RDAO-03</td><td>Buscar reserva inexistente</td><td>ID inválido</td><td>null</td></tr>
+</table>
 
 <h3>Clases de equivalencia</h3>
 <ul>
@@ -586,6 +610,12 @@ También se han desarrollado pruebas para la capa de presentación, verificando 
 
 
 <h2>4.6 — SolicitudReservaDAO</h2>
+<table>
+  <tr><th>ID</th><th>Caso de Prueba</th><th>Entrada</th><th>Resultado Esperado</th></tr>
+  <tr><td>SDAO-01</td><td>Obtener solicitudes propietario</td><td>Propietario con solicitudes</td><td>Lista de solicitudes</td></tr>
+  <tr><td>SDAO-02</td><td>Obtener solicitudes propietario sin datos</td><td>Propietario sin inmuebles</td><td>Lista vacía</td></tr>
+  <tr><td>SDAO-03</td><td>Consulta solicitud por ID</td><td>ID válido</td><td>Solicitud encontrada</td></tr>
+</table>
 
 <h3>Clases de equivalencia</h3>
 <ul>
