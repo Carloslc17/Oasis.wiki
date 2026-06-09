@@ -55,11 +55,6 @@ Las herramientas y sistemas con los que interactúa el proyecto son:
 - **RFC (Request for Change):** Solicitud formal de cambio sobre uno o más elementos de configuración.
 - **CCB (Change Control Board):** Órgano responsable de revisar y aprobar las solicitudes de cambio.
 
-### Referencias
-
-- Estándares internos de la organización en gestión de configuración.
-- **IEEE 828** para la documentación de configuración de software.
-- **ISO 12207** para procesos de ciclo de vida del software.
 
 ---
 
