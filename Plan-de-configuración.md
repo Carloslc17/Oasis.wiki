@@ -1,8 +1,0 @@
-- [[Plan de Configuracion#1-introducción | 1. Introducción]]
-- [[Plan de Configuracion#2-criterios-para-identificación-de-elementos-de-configuración | 2. Elementos de Configuración]]
-- [[Plan de Configuracion#3-responsabilidades-y-autoridades | 3. Responsabilidades]]
-- [[Plan de Configuracion#4-organización-del-proyecto | 4. Organización]]
-- [[Plan de Configuracion#5-responsabilidades-de-la-gc | 5. Responsabilidades GC]]
-- [[Plan de Configuracion#6-políticas-aplicables-directivas-y-procedimientos | 6. Políticas]]
-- [[Plan de Configuracion#7-actividades-planificadas-agenda-y-recursos | 7. Actividades]]
-- [[Plan de Configuracion#8-mantenimiento-del-plan-de-gc | 8. Mantenimiento]]
