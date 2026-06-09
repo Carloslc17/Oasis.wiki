@@ -595,6 +595,327 @@ También se han desarrollado pruebas para la capa de presentación, verificando 
   <li>Resultados incorrectos si la relación no está bien definida.</li>
 </ul>
 
+<h1>Casos de prueba</h1>
+---
+
+<h2>GestorUsuarios</h2>
+
+<table>
+<tr>
+<th>ID</th>
+<th>Caso de Prueba</th>
+<th>Entrada</th>
+<th>Resultado Esperado</th>
+</tr>
+
+<tr>
+<td>GU-01</td>
+<td>Registrar propietario existente</td>
+<td>Usuario ya registrado</td>
+<td>Error de registro</td>
+</tr>
+
+<tr>
+<td>GU-02</td>
+<td>Registrar propietario válido</td>
+<td>Datos correctos</td>
+<td>Propietario creado</td>
+</tr>
+
+<tr>
+<td>GU-03</td>
+<td>Registrar inquilino válido</td>
+<td>Datos correctos</td>
+<td>Inquilino creado</td>
+</tr>
+</table>
+
+<h2>GestorInmuebles</h2>
+
+<table>
+<tr>
+<th>ID</th>
+<th>Caso de Prueba</th>
+<th>Entrada</th>
+<th>Resultado Esperado</th>
+</tr>
+
+<tr>
+<td>GI-01</td>
+<td>Registrar inmueble con usuario inexistente</td>
+<td>ID usuario inválido</td>
+<td>Error</td>
+</tr>
+
+<tr>
+<td>GI-02</td>
+<td>Registrar inmueble con usuario no propietario</td>
+<td>Usuario inquilino</td>
+<td>Error</td>
+</tr>
+
+<tr>
+<td>GI-03</td>
+<td>Registrar inmueble válido</td>
+<td>Propietario válido</td>
+<td>Inmueble registrado</td>
+</tr>
+
+<tr>
+<td>GI-04</td>
+<td>Obtener inmuebles de usuario inexistente</td>
+<td>ID inválido</td>
+<td>Error</td>
+</tr>
+
+<tr>
+<td>GI-05</td>
+<td>Añadir disponibilidad a inmueble inexistente</td>
+<td>ID inmueble inválido</td>
+<td>Error</td>
+</tr>
+
+<tr>
+<td>GI-06</td>
+<td>Añadir disponibilidad válida</td>
+<td>Datos correctos</td>
+<td>Disponibilidad añadida</td>
+</tr>
+
+<tr>
+<td>GI-07</td>
+<td>Eliminar inmueble</td>
+<td>Inmueble existente</td>
+<td>Inmueble eliminado</td>
+</tr>
+</table>
+
+<h2>GestorBusquedas</h2>
+
+<table>
+<tr>
+<th>ID</th>
+<th>Caso de Prueba</th>
+<th>Entrada</th>
+<th>Resultado Esperado</th>
+</tr>
+
+<tr>
+<td>GB-01</td>
+<td>Buscar con fechas inválidas</td>
+<td>Fecha inicio mayor que fecha fin</td>
+<td>Error</td>
+</tr>
+
+<tr>
+<td>GB-02</td>
+<td>Buscar inmueble disponible</td>
+<td>Fechas válidas</td>
+<td>Resultados encontrados</td>
+</tr>
+
+<tr>
+<td>GB-03</td>
+<td>Buscar sin coincidencias</td>
+<td>Fechas válidas</td>
+<td>Lista vacía</td>
+</tr>
+
+<tr>
+<td>GB-04</td>
+<td>Añadir favorito con usuario inexistente</td>
+<td>Usuario inválido</td>
+<td>Error</td>
+</tr>
+
+<tr>
+<td>GB-05</td>
+<td>Añadir favorito con usuario no inquilino</td>
+<td>Propietario</td>
+<td>Error</td>
+</tr>
+
+<tr>
+<td>GB-06</td>
+<td>Añadir favorito con inmueble inexistente</td>
+<td>Inmueble inválido</td>
+<td>Error</td>
+</tr>
+
+<tr>
+<td>GB-07</td>
+<td>Añadir favorito correctamente</td>
+<td>Datos válidos</td>
+<td>Favorito añadido</td>
+</tr>
+
+<tr>
+<td>GB-08</td>
+<td>Obtener favoritos</td>
+<td>Usuario válido</td>
+<td>Lista obtenida</td>
+</tr>
+</table>
+
+<h2>GestorReservas</h2>
+
+<table>
+<tr>
+<th>ID</th>
+<th>Caso de Prueba</th>
+<th>Entrada</th>
+<th>Resultado Esperado</th>
+</tr>
+
+<tr>
+<td>GR-01</td>
+<td>Crear reserva con disponibilidad inexistente</td>
+<td>ID inválido</td>
+<td>Error</td>
+</tr>
+
+<tr>
+<td>GR-02</td>
+<td>Crear reserva con usuario no inquilino</td>
+<td>Propietario</td>
+<td>Error</td>
+</tr>
+
+<tr>
+<td>GR-03</td>
+<td>Crear reserva válida</td>
+<td>Datos correctos</td>
+<td>Reserva creada</td>
+</tr>
+
+<tr>
+<td>GR-04</td>
+<td>Crear solicitud con disponibilidad inexistente</td>
+<td>ID inválido</td>
+<td>Error</td>
+</tr>
+
+<tr>
+<td>GR-05</td>
+<td>Crear solicitud con usuario inexistente</td>
+<td>Usuario inválido</td>
+<td>Error</td>
+</tr>
+
+<tr>
+<td>GR-06</td>
+<td>Crear solicitud con usuario no inquilino</td>
+<td>Propietario</td>
+<td>Error</td>
+</tr>
+
+<tr>
+<td>GR-07</td>
+<td>Crear solicitud válida</td>
+<td>Datos correctos</td>
+<td>Solicitud creada</td>
+</tr>
+
+<tr>
+<td>GR-08</td>
+<td>Reserva directa permitida</td>
+<td>Disponibilidad directa</td>
+<td>Reserva creada</td>
+</tr>
+
+<tr>
+<td>GR-09</td>
+<td>Reserva directa no permitida</td>
+<td>Solicitud previa requerida</td>
+<td>Operación rechazada</td>
+</tr>
+
+<tr>
+<td>GR-10</td>
+<td>Obtener reservas siendo inquilino</td>
+<td>Usuario válido</td>
+<td>Lista de reservas</td>
+</tr>
+</table>
+
+<h2>GestorPagos</h2>
+
+<table>
+<tr>
+<th>ID</th>
+<th>Caso de Prueba</th>
+<th>Entrada</th>
+<th>Resultado Esperado</th>
+</tr>
+
+<tr>
+<td>GP-01</td>
+<td>Pago de reserva inexistente</td>
+<td>ID inválido</td>
+<td>Error</td>
+</tr>
+
+<tr>
+<td>GP-02</td>
+<td>Pago con usuario inexistente</td>
+<td>Usuario inválido</td>
+<td>Error</td>
+</tr>
+
+<tr>
+<td>GP-03</td>
+<td>Pago por usuario no inquilino</td>
+<td>Propietario</td>
+<td>Error</td>
+</tr>
+
+<tr>
+<td>GP-04</td>
+<td>Pago correcto</td>
+<td>Datos válidos</td>
+<td>Pago registrado</td>
+</tr>
+</table>
+
+<h2>GestorNotificaciones</h2>
+
+<table>
+<tr>
+<th>ID</th>
+<th>Caso de Prueba</th>
+<th>Entrada</th>
+<th>Resultado Esperado</th>
+</tr>
+
+<tr>
+<td>GN-01</td>
+<td>Obtener solicitudes con usuario inexistente</td>
+<td>Usuario inválido</td>
+<td>Error</td>
+</tr>
+
+<tr>
+<td>GN-02</td>
+<td>Obtener solicitudes con usuario no propietario</td>
+<td>Inquilino</td>
+<td>Error</td>
+</tr>
+
+<tr>
+<td>GN-03</td>
+<td>Obtener solicitudes válidas</td>
+<td>Propietario válido</td>
+<td>Lista obtenida</td>
+</tr>
+
+<tr>
+<td>GN-04</td>
+<td>Obtener solicitud concreta</td>
+<td>ID solicitud válido</td>
+<td>Solicitud encontrada</td>
+</tr>
+</table>
+
 
 
 </body></html><!--EndFragment-->
