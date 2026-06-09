@@ -109,7 +109,7 @@ A partir de los resultados obtenidos se han identificado diferentes tipos de iss
 <h2>Proceso de mantenimiento</h2>
 
 <p>
-Tras la finalización del desarrollo, se ha llevado a cabo un proceso de mantenimiento centrado en la mejora de la calidad del sistema.
+Tras la finalización del desarrollo, se llevara a cabo un proceso de mantenimiento centrado en la mejora de la calidad del sistema.
 </p>
 
 <p>
@@ -123,7 +123,7 @@ Este proceso ha incluido:
 </ul>
 
 <p>
-El mantenimiento se ha realizado en una rama específica del repositorio, permitiendo aplicar los cambios de forma controlada antes de su integración en la rama principal.
+El mantenimiento se realizara de forma progresiva.
 </p>
 
 <hr>
