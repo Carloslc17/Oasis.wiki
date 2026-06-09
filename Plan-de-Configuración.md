@@ -190,5 +190,3 @@ El proyecto utiliza versionado semántico `vX.Y.Z`. Cada nuevo tag en `master` d
 El Plan de Gestión de Configuración se revisará al comienzo de cada fase crítica del proyecto y cuando se produzcan cambios significativos en la arquitectura, las herramientas o los miembros del equipo. Las revisiones se documentarán en el historial de la wiki y se notificarán a todos los miembros del equipo.
 
 ---
-
-*Última actualización: junio 2026*
