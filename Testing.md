@@ -438,6 +438,18 @@ También se han desarrollado pruebas para la capa de presentación, verificando 
 </ul>
 
 <h2>4.1 — GestorBD</h2>
+<h3>4.1 — GestorBD (Operaciones CRUD Generales)</h3>
+<table>
+  <tr><th>ID</th><th>Caso de Prueba</th><th>Entrada</th><th>Resultado Esperado</th></tr>
+  <tr><td>GBD-01</td><td>Seleccionar entidad existente</td><td>ID válido</td><td>Objeto entidad retornado</td></tr>
+  <tr><td>GBD-02</td><td>Seleccionar entidad inexistente</td><td>ID no registrado</td><td>null</td></tr>
+  <tr><td>GBD-03</td><td>Listar todas las entidades (lleno)</td><td>BD con datos</td><td>Lista con elementos</td></tr>
+  <tr><td>GBD-04</td><td>Listar todas las entidades (vacío)</td><td>BD vacía</td><td>Lista vacía</td></tr>
+  <tr><td>GBD-05</td><td>Insertar entidad válida</td><td>Objeto nuevo</td><td>Persistencia confirmada</td></tr>
+  <tr><td>GBD-06</td><td>Actualizar entidad</td><td>Objeto con cambios</td><td>Entidad actualizada</td></tr>
+  <tr><td>GBD-07</td><td>Eliminar por ID existente</td><td>ID válido</td><td>Objeto eliminado</td></tr>
+  <tr><td>GBD-08</td><td>Eliminar por ID inexistente</td><td>ID inválido</td><td>Sin cambios</td></tr>
+</table>
 
 <h3>Clases de equivalencia</h3>
 <ul>
